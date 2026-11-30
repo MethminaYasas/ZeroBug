@@ -85,7 +85,7 @@ If you like Zer🐞Bug:
 </p>
 
 <p align="center">
-  **Made with 💚 by Team Zer🐞Bug**
+  <b>Made with 💚 by Team Zer🐞Bug</b>
 </p>
 
 <p align="center">
