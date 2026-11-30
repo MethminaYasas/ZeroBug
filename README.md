@@ -59,8 +59,8 @@ Transform your smartphone into a powerful scanning companion! From images and PD
 </p>
 
 <p align="center">
-  <img src="screenshots/5.jpeg" width="250" />
   <img src="screenshots/6.jpeg" width="250" />
+  <img src="screenshots/5.jpeg" width="250" />
 </p>
 
 <p align="center">
