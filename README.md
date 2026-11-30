@@ -48,7 +48,7 @@ Transform your smartphone into a powerful scanning companion! From images and PD
 ## 📸 App Screenshots
 
 <p align="center">
-  <img src="screenshots/1.png" width="250" />
+  <img src="screenshots/1.jpeg" width="250" />
   <img src="screenshots/2.png" width="250" />
 </p>
 
