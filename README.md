@@ -47,39 +47,39 @@ Transform your smartphone into a powerful scanning companion! From images and PD
 
 ## 📸 App Screenshots
 
-<p align="center">
+ <p align="center">
   <img src="screenshots/1.jpeg" width="250" />
-  <img src="screenshots/2.png" width="250" />
+  <img src="screenshots/2.jpeg" width="250" />
 </p>
 
 <p align="center">
-  <img src="screenshots/3.png" width="250" />
-  <img src="screenshots/4.png" width="250" />
+  <img src="screenshots/3.jpeg" width="250" />
+  <img src="screenshots/4.jpeg" width="250" />
 </p>
 
 <p align="center">
-  <img src="screenshots/5.png" width="250" />
-  <img src="screenshots/6.png" width="250" />
+  <img src="screenshots/5.jpeg" width="250" />
+  <img src="screenshots/6.jpeg" width="250" />
 </p>
 
 <p align="center">
-  <img src="screenshots/7.png" width="250" />
-  <img src="screenshots/8.png" width="250" />
+  <img src="screenshots/7.jpeg" width="250" />
+  <img src="screenshots/8.jpeg" width="250" />
 </p>
 
 <p align="center">
-  <img src="screenshots/9.png" width="250" />
-  <img src="screenshots/10.png" width="250" />
+  <img src="screenshots/9.jpeg" width="250" />
+  <img src="screenshots/10.jpeg" width="250" />
 </p>
 
 <p align="center">
-  <img src="screenshots/11.png" width="250" />
-  <img src="screenshots/12.png" width="250" />
+  <img src="screenshots/11.jpeg" width="250" />
+  <img src="screenshots/12.jpeg" width="250" />
 </p>
 
 <p align="center">
-  <img src="screenshots/13.png" width="250" />
-  <img src="screenshots/14.png" width="250" />
+  <img src="screenshots/13.jpeg" width="250" />
+  <img src="screenshots/14.jpeg" width="250" />
 </p>
 
 ---
